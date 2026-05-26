@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Represents a registered athlete or team user at Forge CT.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Unified identification UID matching Auth UID" },
+        "nome": { "type": "string", "description": "Full name of the athlete" },
+        "email": { "type": "string", "description": "Email address of the athlete" },
+        "unidade": { "type": "string", "description": "Primary gym CT location" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Modification timestamp" }
+      },
+      "required": ["uid", "nome", "email", "unidade", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Athlete registry entries keyed by the unique user client ID"
+    }
+  }
+}

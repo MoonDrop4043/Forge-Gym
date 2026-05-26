@@ -1,0 +1,6 @@
+{
+  "name": "Ironberg CT - Premium Gym Reimagined",
+  "description": "A high-performance, premium training center website with an editorial design, interactive membership exploration, and an AI-powered fitness assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
